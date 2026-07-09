@@ -1,0 +1,80 @@
+{{ 'banner.css' | asset_url | stylesheet_tag }}
+
+<div class="custom-banner-section">
+  <div class="banner-top-image">
+    <img src="{{ 'Frame.png' | asset_url }}" alt="Banner Top Pattern" loading="lazy">
+  </div>
+
+  <div class="banner-bottom-container">
+
+  
+    <div class="banner-content-left">
+      <h1 class="banner-title">{{ section.settings.heading }}</h1>
+      <p class="banner-description">{{ section.settings.subheading }}</p>
+
+      <a href="{{ section.settings.button_link }}" class="banner-btn">
+        {{ section.settings.button_text }}
+        <span class="btn-arrow">→</span>
+      </a>
+    </div>
+
+    <div class="banner-image-right">
+      <img src="{{ 'LowerFrame.png' | asset_url }}" alt="Banner Bottom Detail" loading="lazy">
+    </div>
+
+  </div>
+
+  {% if section.settings.bottom_text != blank %}
+  <div class="banner-bottom-strip">
+    <p class="bottom-strip-text">{{ section.settings.bottom_text }}</p>
+  </div>
+  {% endif %}
+
+</div>
+
+{% schema %}
+{
+  "name": "Custom Gift Banner",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "The Gift Guide"
+    },
+    {
+      "type": "textarea",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Discover Joy: Your Ultimate Holiday Gift Destination. Explore our curated selection and find the perfect gift."
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "SHOP NOW"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button Link"
+    },
+    {
+      "type": "text",
+      "id": "bottom_text",
+      "label": "Bottom Strip Text",
+      "default": "SUSTAINABLE, ETHICALLY MADE CLOTHES IN SIZES XXS TO 6XL"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Gift Banner"
+    }
+  ]
+}
+{% endschema %}
+
+
+
+
+
