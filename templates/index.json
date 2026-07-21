@@ -8,17 +8,18 @@
  * ------------------------------------------------------------
  */{
   "sections": {
-    "custom_banner_ahmed": {
+    "banner": {
       "type": "banner",
       "settings": {
         "heading": "The Gift Guide",
         "subheading": "Discover Joy: Your Ultimate Holiday Gift Destination.",
         "button_text": "SHOP NOW",
-        "button_link": "shopify://collections/all"
+        "button_link": "shopify://collections/all",
+        "bottom_text": "SUSTAINABLE, ETHICALLY MADE CLOTHES IN SIZES XXS TO 6XL"
       }
     },
-    "product_list_fa6P9H": {
-      "type": "product-list",
+    "grid": {
+      "type": "grid",
       "blocks": {
         "static-header": {
           "type": "_product-list-content",
@@ -205,7 +206,7 @@
     }
   },
   "order": [
-    "custom_banner_ahmed",
-    "product_list_fa6P9H"
+    "banner",
+    "grid"
   ]
 }

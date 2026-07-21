@@ -26,5 +26,6 @@
   </dialog>
 </quick-add-dialog>
 
-{% render 'quick-add-modal-styles' %}
+
+{{ 'quick-add-modal.css' | asset_url | stylesheet_tag }}
 {% render 'product-media-gallery-content-styles' %}

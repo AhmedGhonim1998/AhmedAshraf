@@ -8,7 +8,7 @@
         </button>
 
         <div class="site-header__logo">
-            <a href="/" class="site-header__logo-link">TISSO VISION</a>
+          <img src="{{ 'tissovission.png' | asset_url }}" alt="Logo" class="site-header__logo-image" style="max-height: 25px; width: auto; display: block;">
         </div>
 
         <div class="site-header__nav-wrapper" id="AccessibleNav">
@@ -24,6 +24,7 @@
         </div>
     </div>
 </header>
+<script src="{{ 'header.js' | asset_url }}"></script>
 
 {% schema %}
 {
@@ -76,12 +77,3 @@
 
 
 
-
-
-
-
-
-
-
-
-<script src="{{ 'header.js' | asset_url }}" defer></script>

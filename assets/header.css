@@ -1,7 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap');
 body {
     margin: 0;
     padding: 0;
 }
+
 
 .site-header {
     background-color: #F5F5F5;
@@ -12,9 +14,9 @@ body {
 }
 
 .container {
-    max-width: 1200px;
+    max-width: 1600px;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 0 40px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -55,6 +57,7 @@ body {
 .site-header__button:hover {
     transform: translateY(-2px);
 }
+    
 
 
 .menu-toggle {
@@ -107,8 +110,9 @@ body {
         position: absolute;
         left: 50%;
         transform: translateX(-50%);
+        width: 150px;
     }
-
+    
     .site-header__nav-wrapper {
         position: absolute;
         top: 100%; 
